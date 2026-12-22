@@ -1,10 +1,14 @@
+
 pipeline {
     agent any
 
     stages {
+
         stage('Run App') {
             steps {
-                bat 'python app.py'
+                bat '''
+                    "C:\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" app.py
+                '''
             }
         }
 
