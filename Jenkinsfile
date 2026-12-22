@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -5,8 +6,9 @@ pipeline {
         stage('Run Python') {
             steps {
                 bat '''
-                    python --version
-                    python first.py
+                    "C:\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" --version
+
+                    "C:\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" first.py
                 '''
             }
         }
