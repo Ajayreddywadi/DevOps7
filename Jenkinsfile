@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Run Python') {
             steps {
-                bat 'py first.py'
+                bat 'python first.py'
             }
         }
     }
